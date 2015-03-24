@@ -1,13 +1,13 @@
-OpenMediAid is a crowdsourced, *non-profit*, open medicine platform built to support patients in their search for medical information. It connects patients with similar conditions into support groups wherein each individual can benefit from the experiences and insights of other members.
+OpenMediAid is a crowdsourced, *non-profit*, open medicine platform built to guide patients in their search for medical information and community support. A platform that strongly relies on patient experiences and expertise as a valuable source of information.
 
-OpenMediAid is built as a *data-driven social network with* databases of medical knowledge and *tools for* visualization and statistical *analysis of medical data*.
+OpenMediAid is built as a *data-driven social network with* databases of medical knowledge and *tools for* visualization and statistical *analysis of medical data*. It is able to connect patients with similar conditions into support groups such that each individual can benefit from the insights of other members.
 
-It aims to support a *collaborative* approach to medical decision making based on evidence:
+OpenMediAid aims to support a *collaborative* approach to medical decision making based on evidence:
 Structured *data collection and knowledge transfer* within a large community increases information transparency and *empowers patients* to take qualified medical decisions.
 
 "!https://github.com/open-medicine-initiative/homepage/wiki/resources/profile-matching-process.png(openmediaid)!":https://github.com/open-medicine-initiative/homepage/wiki/resources/profile-matching-process.png
 
-Patients manage and share their medical profiles online (1). Supervised machines match patients based on their medical profiles (2) to create support groups (a), case-specific medical reports (b) and lots useful of statistics (c).
+Patients manage and share their medical profiles online (1). Supervised machines match patients based on their medical profiles (2) to create support groups (a), case-specific medical reports (b) and lots useful of statistics ==(c)==.
 
 <hr />
 _Patients use OpenMediAid to:_
@@ -202,6 +202,6 @@ bq. Conclusion: Systematic bias favours products which are made by the company f
 
 fn3."The scandal of poor medical research":http://www.bmj.com/content/308/6924/283
 
-fn4."Reporting bias of medical research":http://www.biomedcentral.com/content/pdf/1745-6215-11-37.pdf)
+fn4."Reporting bias of medical research":http://www.biomedcentral.com/content/pdf/1745-6215-11-37.pdf
 
-fn5."Number needed to treat":http://www.wired.com/2014/10/number-needed-to-treat)
+fn5."Number needed to treat":http://www.wired.com/2014/10/number-needed-to-treat
