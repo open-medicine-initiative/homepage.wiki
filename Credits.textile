@@ -20,5 +20,5 @@ for offering a great, agile (and free!) tool to help individuals and groups to b
 !images/hallofame/manitu.gif(manitu)!
 for their donation of a powerful root server to host our infrastructure. manitu is a professional hosting provider based in Germany and like to support non-profit projects and take social and ecological responsibility seriously. Thank you "manitu":www.manitu.de!
 
-!http://berlin.thinkfarm.de/wp-content/uploads/TF-Logo.png
-the "Thinkfarm":http://thinkfarm.de for being an awesome co-working space with lots of great people and projects. 
+!http://berlin.thinkfarm.de/wp-content/uploads/TF-Logo.png(Thinkfarm-Logo)!
+the "Thinkfarm":http://thinkfarm.de for being an awesome co-working space with lots of great people and projects. Thank you, farmeras and farmeros!
