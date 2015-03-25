@@ -2,18 +2,23 @@ h1(#hall-of-fame). Hall of fame
 
 OpenMediAid would not be what it is without all the contributions made by great people and organizations. We want to appreciate their work and by showing the mosaik of contributions where each single piece matters.
 
-<a name="thank-you"></a>
+h2(#people). People
+* "Sven Gumbrecht":http://gumbrecht.org/ for his advice on the by-laws and founding process of the "Open Medicine Initiative":http://open-medicine-initiative.org
+* Christof Lange for his many hours of work on our server infrastructure
 
-h2(#projects-tools-and-organizations...). Projects, tools and organizations...
 
-We are using great, free tools and open source software to accomplish our mission. We want to say thank you to the many people who donate their time to build them. We also received contributions from businesses wanting to support the project.
+h2(#protoolsorg). Projects, tools and organizations...
+
+We are using great, free tools and open source software to accomplish our mission. We want to say thank you to the many people who donate their time to build them. We also received contributions from businesses wanting to support the project. We want to thank...
 
 !images/hallofame/github.png(Github)!!images/hallofame/octocat.jpg(Github)!
-We love Github because it promotes the idea of collaboration. Everybody can fork repositories to contribute code or even start her/his own project with it. Everything is accessible and open source right from the beginning. Thank you github!<br />
+for hosting the largest open source community and for promoting the idea of collaboration and idea sharing. Thank you "github":www.github.com!<br />
 
 !images/hallofame/trello.png(Trello)!
-Trello is a lean and clean solution for managing lists of information items on dashboard like screens. Dashboards can be public and unlimited users can collaborate. The basic account is free of charge - which is great. Thank you Trello!
+for offering a great, agile (and free!) tool to help individuals and groups to be organized. Thank you "Trello":www.trello.com!
 
 !images/hallofame/manitu.gif(manitu)!
-"manitu":www.manitu.de is a professional hosting provider based in Germany. They like to support non-profit projects and take social and ecological responsibility seriously. Manitu has donated a powerful root server to host the projects infrastructure. Thank you manitu!
+for their donation of a powerful root server to host our infrastructure. manitu is a professional hosting provider based in Germany and like to support non-profit projects and take social and ecological responsibility seriously. Thank you "manitu":www.manitu.de!
 
+!http://berlin.thinkfarm.de/wp-content/uploads/TF-Logo.png
+the "Thinkfarm":http://thinkfarm.de for being an awesome co-working space with lots of great people and projects. 
