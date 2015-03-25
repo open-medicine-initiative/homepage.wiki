@@ -1,42 +1,20 @@
-<a name="data-collection"></a>
-
 h2(#data-collection). Data collection
+For openmediaid to function properly quite a lot of seed data has to be collected and added to the system. The system needs to know about the medical language as well as have a repertoire of medical profiles used to describe the common cases of known diseases. These archetype profiles can be defined based on existing literature (books of medical knowledge), (meta-)studies and information gathered from existing databases. We need quite some man power to accomplish this task and the main challenge is to build and manage the community of volunteers to do that.
 
-Large sets of real patient data is a prerequisite for the machine learning to function properly. The quality of clustered profiles depends on the size of the samples used to generate the profile.
+We plan to organize collaborations with groups of students and medical research or educational institutions. We will build tools (visual editor with language processing support) to make data collection an educational and enjoyable experience and scalable process. We want to organize hackathons and have ideas like hosting a data collection summer camp.
 
-Sources for patient profiles:
-
-* Patients themselves. Will take a while until patients submit quality data.
-
-* Digitize existing (paper based) patient profiles with groups of volunteers
-
-* designed as part of a course (additional seminar) in university of medicine
-
-* organized data collection camps
-
-* establishing helpdesks for patients to have their record digitized
-
-Starting without patient profiles:
-Archetype profiles can be defined based on existing literature (books of medical knowledge), (meta-)studies and databases.
-
-<a name="data-quality"></a>
+For the machine learning to function properly, we need to grow our sets of real patient medical records because the quality of clustered profiles largely depends on the sample size. We need patients to use the system and submit their stories and experience. We have ideas about establishing help-desks for patients who want to have their health record digitized and feel like needing help.
 
 h2(#data-quality). Data quality
 
 Data quality will be a primary issue in running an open medical information platform where everybody can enter data and as such has an influence on the functions working with that data. To protect against fraud or data corruption it should be ensured that
 
 * a medical profile belongs to a real person and only one profile per person is available
-
 * different methods of profile verification are available (sms, post ident, helpdesks)
-
 * dynamic verification scores (secret) influence the profiles impact
-
 * new, unverified profiles are not considered in clustering
-
 * there is a continuous peer-review process of profiles and other parts of the model
-
 * bots are be kept-out of the system
-
 * automatic systems detect suspicious activity (secret)
 
 Similar to the elaborate permission system used by the "stackexchange":http://stackexchange.com/ communities, a system of control is established using different roles that a community member can fulfil
@@ -44,16 +22,10 @@ Similar to the elaborate permission system used by the "stackexchange":http://st
 Other factors that influence data quality:
 
 * Mapping of natural language based descriptions with medical classifiers need to be accurate and intuitive
-
 * Excellent editor/wizard to guide anamnesis
-
 * Internationalization and handling of synonyms as well as ambiguous terms
-
 * Striving towards complete profiles
-
 * Flexible data model that can evolve with growing data and requirements
-
-<a name="ui"></a>
 
 h2(#user-interface). User Interface
 
