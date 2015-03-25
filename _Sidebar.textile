@@ -6,6 +6,7 @@
 * "Medical Data Model":Medical-Data-Model
 * "Data Privacy":Data-Privacy
 * "Project Plan &amp; Status":Home#project-planning
+* "Contribute":Home#contribute
 
 <hr />
 
@@ -30,16 +31,12 @@
 * "Can this be done?":FAQ#can-this-be-done
 * "Isn't self-diagnosis dangerous?":FAQ#dangers-of-self-diagnosis
 
-<hr />
-
-*"Contribute":Home#contribute*
-* "Code":https://github.com/open-medicine-initiative/openmediaid
-* "Developer documentation":http://open-medicine-initiative.github.io/openmediaid/
 
 <hr />
 
-*"Contact":Home#contact*
+*About*
 * "Core Team":About-us#core-team
 * "Support Team":About-us#support-team
 * "Board of advisors":About-us#board-of-advisors
+* "Credits":Credits
 
