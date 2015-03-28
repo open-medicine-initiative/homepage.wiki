@@ -1,13 +1,21 @@
 OpenMediAid is a crowdsourced, *non-profit*, open medicine platform built to guide patients in their search for medical information and community support. A platform that strongly relies on patient experiences and expertise as a valuable source of information.
 
+h6. Technology
+
 OpenMediAid is built as a *data-driven social network with* databases of medical knowledge and *tools for* visualization and statistical *analysis of medical data*. It is able to connect patients with similar conditions into support groups such that each individual can benefit from the insights of other members.
+
+h6. Data
 
 OpenMediAid aims to support a *collaborative* approach to medical decision making based on evidence:
 Structured *data collection and knowledge transfer* within a large community increases information transparency and *empowers patients* to take qualified medical decisions.
 
+h6. Community
+
+OpenMediAid is about a community of people collaborating to find the best solutions for their health problems. 
+
 "!https://github.com/open-medicine-initiative/homepage/wiki/resources/profile-matching-process.png(openmediaid)!":https://github.com/open-medicine-initiative/homepage/wiki/resources/profile-matching-process.png
 
-Patients manage and share their medical profiles online (1). Supervised machines match patients based on their medical profiles (2) to create support groups (a), case-specific medical reports (b) and lots useful of statistics ==(c)==.
+Patients manage and share their medical profiles on the platform (1). Supervised machines match patients based on their medical profiles (2) to create support groups (a), case-specific medical reports (b) and lots useful of statistics ==(c)==.
 
 <hr />
 _Patients use OpenMediAid to:_
