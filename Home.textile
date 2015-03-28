@@ -13,8 +13,6 @@ h6. Community
 
 OpenMediAid is about a community of people collaborating to find the best solutions for their health problems.
 
-h6. Profile matching
-
 "!https://github.com/open-medicine-initiative/homepage/wiki/resources/profile-matching-process.png(openmediaid)!":https://github.com/open-medicine-initiative/homepage/wiki/resources/profile-matching-process.png
 
 Patients manage and share their medical profiles on the platform (1). Supervised machines match patients based on their medical profiles (2) to create support groups (a), case-specific medical reports (b) and lots useful of statistics ==(c)==.
