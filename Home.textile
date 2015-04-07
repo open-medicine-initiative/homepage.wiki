@@ -176,7 +176,7 @@ _Note: We are planning to crowd-fund salaries for all major positions but until 
 
 <hr />
 
-If you can not offer continuous support but still want to help out, check out our *"list of contributions":https://trello.com/b/I3o3m2Ix.* You can also become a member of our *board of advisors*.
+If you can not offer continuous support but still want to help out, check out our *"list of contributions":https://trello.com/b/I3o3m2Ix.* You can also become a member of our *"board of advisors":about-us#board-of-advisors*.
 
 If you are a developer, please check out our "issue list":https://github.com/open-medicine-initiative/OpenMediAid/labels/help-wanted.
 
