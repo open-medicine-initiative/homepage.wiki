@@ -170,14 +170,7 @@ bq. *I not only use all the brains that I have, but all that I can borrow.*<br /
 
 OpenMediAid is a crowd-sourced project - it is *built with* the support of *a community of volunteers*.
 <a name="join-the-force"></a>
-We need people willing to continuously support the project. We are especially looking for expertise in
-
-* "Diagnosis &amp; Treatment of Disease":https://trello.com/c/hEJSd4Ta
-* "Data Science":https://trello.com/c/VZafmORA
-* "Community Management":https://trello.com/c/YnV0dlWm/
-* "Developer operations":https://trello.com/c/SiM2NUsV/
-* "JavaScript Frontend Development":https://trello.com/c/1SR8zdxi/
-* "JavaScript Backend Development":https://trello.com/c/F23JGan5/
+We need people willing to continuously support the project. Have a look at our "open positions":about-us#open-positions.
 
 _Note: We are planning to crowd-fund salaries for all major positions but until we are, all support is purely volunteer._
 
