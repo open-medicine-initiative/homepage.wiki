@@ -1,6 +1,6 @@
-h6. A community of patients
+h6. Communities of patients
 
-OpenMediAid is a crowdsourced, *non-profit*, open medicine platform built to guide patients in their search for medical information and community support. It works by treating patient experiences and expertise (crowd wisdom) as a most valuable source for medical recommendations. OpenMediAid is about a community of people collaborating to find the best solutions for their health problems. 
+OpenMediAid is a crowdsourced, *non-profit*, open medicine platform built to guide patients in their search for medical information and community support. It works by treating patient experiences and expertise (crowd wisdom) as a most valuable source for medical recommendations. OpenMediAid is about a communities of patients collaborating to find the best solutions for their health problems. 
 
 h6. combining data
 
