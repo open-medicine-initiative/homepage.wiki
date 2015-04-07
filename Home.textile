@@ -187,7 +187,7 @@ h1(#contact). Contact
 
 Currently, the project is based in Berlin - in an amazing, ecosocial co-working space called "Thinkfarm":http://thinkfarm.de/. You can come for a visit almost any time.
 
-If you want to get in touch write an email to @contact (at) openmediaid (dot) org@
+If you want to get in touch write an email to @hello (at) openmediaid (dot) org@
 
 You can also visit our "Facebook page":https://www.facebook.com/open.medicine.initiative
 
