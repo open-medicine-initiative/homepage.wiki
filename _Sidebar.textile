@@ -7,6 +7,7 @@
 * "Data Privacy":Data-Privacy
 * "Project Plan &amp; Status":Home#project-planning
 * "Contribute":Home#contribute
+* "Hall Of Fame":Credits
 <hr />
 *"Mission Statement":Mission-Statement*
 * "Better Medical Decisions":Mission-Statement#speed-up-decision-making
@@ -24,8 +25,11 @@
 * "Can this be done?":FAQ#can-this-be-done
 * "Isn't self-diagnosis dangerous?":FAQ#dangers-of-self-diagnosis
 <hr />
-*About*
+*"About":About-Us*
 * "Core Team":About-us#core-team
 * "Support Team":About-us#support-team
 * "Board of advisors":About-us#board-of-advisors
-* "Credits":Credits
+* "Contact":Home#contact
+<hr />
+
+"Facebook":https://www.facebook.com/open.medicine.initiative | "Twitter":https://twitter.com/openmediaid
