@@ -1,4 +1,4 @@
-"!https://github.com/open-medicine-initiative/openMediAid/wiki/images/oma/logo_220.png(openmediaid)!":Home
+"!https://github.com/open-medicine-initiative/homepage/wiki/images/oma/logo_220.png(openmediaid)!":Home
 
 * "Features":Features
 * "How it works":How-it-works
