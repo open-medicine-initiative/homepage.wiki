@@ -8,8 +8,8 @@ Are you looking for an opportunity to shape and develop the OpenMediAid platform
 
 |\2. *Benjamin Diedrichsen (30)*, software engineer|
 | studied computer science and economics. He works as a software engineer since 2007 - doing mostly server side programming - and is an active committer in various open source projects.
-Beginning in summer 2009 he spent a year in a rural area of Mexico where he gave computer lessons at a secondary school and managed IT infrastructure of an NGO. In early spring 2012 and after approximately 2 years of persistent health problems, he was diagnosed with a form of rheumatism called Morbus Bechterew. | ??After many consultations with different doctors I experienced how little effort was made to include myself into the process of dealing with my illness. I discovered that the most useful information resulted from internet research, scientific literature and recommendations of people I talked to. 
-During my research I hit many pay-walls and was overwhelmed by unstructured and low-quality medical information floating around the internet. As a software developer I know this can be done much better. As a human being I trust in the powers and intelligence of the crowd. As a patient I want to share their my medical data with others in order to give and receive help.??|
+Beginning in summer 2009 he spent a year in a rural area of Mexico where he gave computer lessons at a secondary school and managed IT infrastructure of an NGO. In early spring 2012 and after approximately 2 years of persistent health problems, he was diagnosed with a form of rheumatism called Morbus Bechterew. | ??After many consultations with different doctors I experienced how little effort was made to include myself into the process of dealing with my illness. The most useful information actually resulted from my own research and recommendations of people I talked to. 
+During my Internet searches I hit many pay-walls and was overwhelmed by unstructured and low-quality medical information.<br /> As a software developer I know this can be done much better. As a human being I trust in the powers and intelligence of the crowd. As a patient I want to share my medical data with others in order to give and receive help.??|
 
 
 
@@ -33,11 +33,13 @@ We are especially looking for
 * Students of medicine
 * DevOps and/or SysAdmins
 * People interested in communications and PR
-* Drupal CMS admin
 
 h2(#board-of-advisors). Board of advisors
 
 The board of advisors consists of experts in different areas who are supporting the project as consultants. They provide the project with their expertise and guidance for specific questions that require very special knowledge.
+
+|\2. *Boris Bornemann (30)*, Psychologist|
+|is pursuing a PhD in psychology/neuroscience at the Max Planck Institute for Human Cognitive and Brain Sciences. His main interest lies in the development of methods that empower people to understand and manage their own mental and bodily health.| ??We're all experts on our own bodies and minds. If this individual expertise is aggregated through a well functioning IT system and combined with scientific knowledge, we will learn new things about illness, treatments and how they work. This potential is acknowledged by OpenMediAid. I try to support the project with my scientific and psychological knowledge such that the medical data model can incorporate mind-body-interactions which have become more and more apparent in medical research of the last decades. I believe OpenMediAid will make a big difference by empowering people and involving their expertise in the endeavour to create healthier lives for all of us.??|
 
 We need more expertise especially in the following areas
 
