@@ -33,11 +33,11 @@ The health care system's general design relies on a small group of trained exper
 
 Medical products and services are increasingly sophisticated but more and more expensive. Economic interests hinder the development of cheap medicine and favour non-transparent markets. The system is broken by design - it simply will not scale with the growing needs of the population because of
 
-  * __Conflicting interests__:[1] From a shareholders point of view it is more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer \["read more...":Deficits-of-health-care-systems#conflicting-interests\]
-  * __Lack of information__:[2] Most of the existing medical knowledge bases are either biased and of low quality or commercial and protected by pay-walls. Too little effort is made to integrate the various sources of information \["read more...":Deficits-of-health-care-systems#lack-of-information\].
-  * __Lack of trust__: Medical information is subject to strict data protection policies which are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making or surveillance \["read more...":Deficits-of-health-care-systems#lack-of-trust\]
+  * __Conflicting interests__:[1] From a shareholders point of view it is more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer. "Read more...":Deficits-of-health-care-systems#conflicting-interests
+  * __Lack of information__:[2] Most of the existing medical knowledge bases are either biased and of low quality or commercial and protected by pay-walls. Too little effort is made to integrate the various sources of information. "Read more...":Deficits-of-health-care-systems#lack-of-information.
+  * __Lack of trust__: Medical information is subject to strict data protection policies which are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making or surveillance. "Read more...":Deficits-of-health-care-systems#lack-of-trust
   * __Lack of time__: Many doctors lament that they do not have sufficient time to spend on a single patient:
-There is not enough room for discussions, explanations or cooperative decision making. Patients regularly don't feel taken seriously \["read more...":Deficits-of-health-care-systems#lack-of-time\].
+There is not enough room for discussions, explanations or cooperative decision making. Patients regularly don't feel taken seriously. "Read more...":Deficits-of-health-care-systems#lack-of-time.
 
 *The patient - a neglected resource*<br />
 Probably the biggest problem of health care systems is that they do not recognize **patients as active agents** and most vital ingredients in their recovery. Patients consult doctors, undergo clinical examinations and treatments and research for relevant medical information.
