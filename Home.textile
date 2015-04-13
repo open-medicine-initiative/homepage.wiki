@@ -29,25 +29,26 @@ _Patients use OpenMediAid to:_
 
 h1(#missed-opportunities-in-health-care). Missed opportunities in health care
 
-The health care system's general design relies on a small group of trained experts and profit-oriented economies to provide medical care to a continuously growing population: the financial and human resources available to provide medical care to the people are outgrown by their increasing needs.
+The health care system's general design relies on a small group of trained experts and profit-oriented economies to provide medical care to a continuously growing population. The financial and human resources available to provide medical care to the people are outgrown by their increasing needs.
 
 Medical products and services are increasingly sophisticated but more and more expensive. Economic interests hinder the development of cheap medicine and favour non-transparent markets. The system is broken by design - it simply will not scale with the growing needs of the population because of
 
-  * Conflicting interests[1]: From a shareholders point of view it is more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer[...]. "Read more":Deficits-of-health-care-systems#conflicting-interests
-  * Lack of information[2]: Most of the existing medical knowledge bases are either biased and of low quality or commercial and protected by pay-walls. Too little effort is made to integrate the various sources of information[...]. "Read more":Deficits-of-health-care-systems#lack-of-information
-  * Lack of trust: Medical information is subject to strict data protection policies which are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making or surveillance. "Read more":Deficits-of-health-care-systems#lack-of-trust
+  * Conflicting interests[1]: From a shareholders point of view it is more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer [...]. <br /> "Read more":Deficits-of-health-care-systems#conflicting-interests
+  * Lack of information[2]: Most of the existing medical knowledge bases are either biased and of low quality or commercial and protected by pay-walls. Too little effort is made to integrate the various sources of information [...]. <br />"Read more":Deficits-of-health-care-systems#lack-of-information
+  * Lack of trust: Medical information is subject to strict data protection policies which are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making or surveillance. <br />"Read more":Deficits-of-health-care-systems#lack-of-trust
   * Lack of time: Many doctors lament that they do not have sufficient time to spend on a single patient:
-There is not enough room for discussions, explanations or cooperative decision making. Patients regularly don't feel taken seriously[...]. "Read more":Deficits-of-health-care-systems#lack-of-time
+There is not enough room for discussions, explanations or cooperative decision making. Patients regularly don't feel taken seriously [...]. <br />"Read more":Deficits-of-health-care-systems#lack-of-time
 
 *The patient - a neglected resource*<br />
-Probably the biggest problem of health care systems is that they do not recognize patients as active agents and most vital ingredients in their recovery. Patients consult doctors, undergo clinical examinations and treatments and research for relevant medical information.<br/>
-Many patients become skilled and knowledgeable about the different aspects of their condition and usually end up with an extensive record of medical data. Their accumulated knowledge and medical records are invaluable sources of information for other people with similar health problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly.
+Probably the biggest problem of health care systems is that they do not recognize **patients as active agents** and most vital ingredients in their recovery. Patients consult doctors, undergo clinical examinations and treatments and research for relevant medical information.
 
-After all, *medicine is an empirical science* and as such medical decisions should be based on knowledge and evidence generated from patient data.
+Many patients become skilled and knowledgeable about the different aspects of their condition and usually end up with an extensive record of medical data. Their **accumulated knowledge** and medical records are invaluable sources of information for other people with similar health problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly.
+
+After all, **medicine is an empirical science** and as such medical decisions should be based on knowledge and evidence generated from patient data.
 
 _If only all this knowledge and data were freely available..._
 
-h1(#crowdsourcing-an-open-data-solution). Crowdsourcing an open data solution
+h1. Crowdsourcing an open data solution
 
 bq. *...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them'... wisdom of crowds is derived not from averaging solutions, but from aggregating them.* <br />
 - _Surowiecki, J. (2004) The Wisdom of Crowds_
