@@ -127,6 +127,7 @@ bq. *We believe in the following values as the foundation for OpenMediAid's succ
 |"How it works":How-it-works | "Recommender system":Recommender-System | "eHealth":http://en.wikipedia.org/wiki/EHealth | "Patient Participation":http://en.wikipedia.org/wiki/Patient_participation |
 
 <a name="project-planning"></a>
+
 h1(#project-planning). Project plan &amp; status
 
 The OpenMediAid project is a vision under active development but still in an early stage - all parts, including this concept, are work in progress (WIP).
