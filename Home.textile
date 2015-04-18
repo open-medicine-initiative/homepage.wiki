@@ -1,3 +1,4 @@
+<a name="top"></a>
 !https://github.com/open-medicine-initiative/homepage/wiki/resources/oma-header.png(openmediaid)!
 
 h6. Communities of patients
