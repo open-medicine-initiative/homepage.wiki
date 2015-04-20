@@ -1,4 +1,6 @@
-<a name="top"></a> h2(#personal-medical-profile). Personal Medical Profile
+<a name="top"></a>
+
+h2(#personal-medical-profile). Personal Medical Profile
 
 A most fundamental feature offered by openMediAid is the management of medical data in form of "medical profiles":Medical-Profiles. A medical profile is a container for health information that *describes a medical case*. It can be owned by a patient or a virtual agent of the system. It can be used in search queries for similar cases or other relevant medical information.
 
