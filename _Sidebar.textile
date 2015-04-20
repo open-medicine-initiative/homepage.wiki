@@ -1,31 +1,31 @@
 "!https://github.com/open-medicine-initiative/homepage/wiki/images/oma/logo_220.png(openmediaid)!":Home
 
-* "Features":Features
-* "How it works":How-it-works
-* "Medical Profiles":Medical-Profiles
-* "Medical Data Model":Medical-Data-Model
-* "Data Privacy":Data-Privacy
+* "Features":Features#top
+* "How it works":How-it-works#top
+* "Medical Profiles":Medical-Profiles#top
+* "Medical Data Model":Medical-Data-Model#top
+* "Data Privacy":Data-Privacy#top
 * "Project Plan &amp; Status":Home#project-planning
 * "Contribute":Home#contribute
-* "Hall Of Fame":Credits
+* "Hall Of Fame":Credits#top
 <hr />
-*"Mission Statement":Mission-Statement*
+*"Mission Statement":Mission-Statement#top*
 * "Better Medical Decisions":Mission-Statement#speed-up-decision-making
 * "Patient Empowerment":Mission-Statement#patient-empowerment
 * "Promote what helps":Mission-Statement#following-evidence
 * "Transparency":Mission-Statement#open-access-medical-information
 <hr />
-*"Challenges":Challenges*
+*"Challenges":Challenges#top*
 * "Data collection":Challenges#data-collection
 * "Data verification":Challenges#data-verification
 * "User Interface":Challenges#ui
 <hr />
-*"Frequently Asked Questions":FAQ*
+*"Frequently Asked Questions":FAQ#top*
 * "What about data privacy?":FAQ#data-privacy
 * "Can this be done?":FAQ#can-this-be-done
 * "Isn't self-diagnosis dangerous?":FAQ#dangers-of-self-diagnosis
 <hr />
-*"About":About-Us*
+*"About":About-Us#top*
 * "Core Team":About-us#core-team
 * "Support Team":About-us#support-team
 * "Board of advisors":About-us#board-of-advisors
