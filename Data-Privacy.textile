@@ -1,4 +1,4 @@
-Medical data is sensitive personal data. But it is also valuable data to share with others. It is therefore important to find a good compromise between data privacy and openness.
+<a name="top"></a>Medical data is sensitive personal data. But it is also valuable data to share with others. It is therefore important to find a good compromise between data privacy and openness.
 
 Network communication always uses secured connections (https) and will work with common anonymizers like Tor.
 
