@@ -1,4 +1,4 @@
-Descriptions of medical concepts may very from person to person (even among experts) and are different depending on language and level of expertise. To rule out those inconsistencies in medical descriptions and to make medical profiles comparable across language and cultural borders *a single representation of knowledge* is necessary.
+<a name="top"></a>Descriptions of medical concepts may very from person to person (even among experts) and are different depending on language and level of expertise. To rule out those inconsistencies in medical descriptions and to make medical profiles comparable across language and cultural borders *a single representation of knowledge* is necessary.
 
 The medical data model provides this building block for descriptions of medical conditions of patients, epidemiology and pathology of diseases as well as other diagnostic knowledge.
 
