@@ -1,4 +1,4 @@
-<a name="top"></a>OPENMEDiAID is built by a community of volunteers - many people contribute in different roles. Contributions may be one-time submissions of ideas, code or other. Some people commit themselves to contribute regularly. Depending on your level of commitment we would love to see you become a member of one of the following teams - check out our [open positions](#open-positions).
+<a name="top"></a>OPENMEDiAID is built by a community of volunteers - many people contribute in different roles. Contributions may be one-time submissions of ideas, code or other. Some people commit themselves to contribute regularly. Depending on your level of commitment we would love to see you become a member of one of the following teams - check out our "open positions":#open-positions.
 
 h2(#core-team). Core Team
 
