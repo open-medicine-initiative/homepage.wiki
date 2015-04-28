@@ -36,11 +36,15 @@ h2(#board-of-advisors). Board of advisors
 
 The board of advisors consists of experts in different areas who are supporting the project as consultants. They provide the project with their expertise and guidance for specific questions that require very special knowledge.
 
-|\2. *Boris Bornemann (30)*, Psychologist|
+|\2. *"Boris Bornemann":http://www.researchgate.net/profile/Boris_Bornemann (30)*, Psychologist|
 |is pursuing a PhD in psychology/neuroscience at the Max Planck Institute for Human Cognitive and Brain Sciences. His main interest lies in the development of methods that empower people to understand and manage their own mental and bodily health.| ??We're all potential experts on our own bodies and minds. If this individual expertise is aggregated through a well functioning IT system and combined with scientific knowledge, we will learn new things about illness, treatments and how they work. This is what OpenMediAid aims for. I try to support the project with my scientific and psychological knowledge such that the medical data model can incorporate mind-body-interactions which have become more and more apparent in medical research. I believe OpenMediAid will make a big difference by empowering people and involving their expertise in the endeavour to create healthier lives for all of us.??|
 
-|\2. *Marcus Jahn (30)*, Psychologist|
+|\2. *Marcus Jahn (29)*, Psychologist|
 |is in the advanced stage of his training as psychotherapist. His diploma thesis focused on the moderating effect of gender on comorbidity. Later, Marcus worked as a diagnostician at the outpatient clinic of the Humboldt Universität zu Berlin and he currently works on a psychiatric unit as well as in an outpatient clinic..| ??When I heard about OPENMEDiAID, I was interested right away. However, I felt that psychogenic symptoms shouldn’t be missed, since psychological factors can be an influential cause, mediator or moderator for somatic complaints and the course of a disease. Therefore I want to help the project by providing a clinical psychology perspective.??|
+
+|\2. *"Peter Tinnemann":http://www.researchgate.net/profile/Peter_Tinnemann2 (47)*, Medical Doctor|
+|co-ordinates Global Health research and teaching at the Charité Berlin as academic staff member of the Institute of Social Medicine, Epidemiology and Health Economics.
+He holds a Master in Public Health from Cambridge University, United Kingdom and a medical degree from Hamburg University. His main interest lies in understanding the impact of the globalisation process on health of populations.| ??Using modern information communication technology combined with crowd knowledge can help us better understand the complexity of influences on health that transcend territorial boundaries and are beyond the capacity of individual nation states’ domestic institutions. I hope that exploring the potential of inter-disciplinary teamwork, collaboration in networks and new modes of communication will help facilitate the global health idea??|
 
 WANT TO BECOME A MEMBER? Write us an email to @advisory-board (at) openmediaid (dot) org@ and tell us about your expertise.
 
