@@ -1,7 +1,7 @@
 "!https://github.com/open-medicine-initiative/homepage/wiki/images/oma/logo_220.png(openmediaid)!":Home#top
 
 * "Features":Features#top
-* "How it works":How-it-works#top
+* "HOW IT WORKS":How-it-works#top
 * "Medical Profiles":Medical-Profiles#top
 * "Medical Data Model":Medical-Data-Model#top
 * "Data Privacy":Data-Privacy#top
