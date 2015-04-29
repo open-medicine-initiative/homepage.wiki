@@ -8,6 +8,7 @@
 * "Project Plan &amp; Status":Home#project-planning
 * "Contribute":Home#contribute
 * "Hall Of Fame":Credits#top
+* "TEAM":About-us#top
 <hr />
 *"Mission Statement":Mission-Statement#top*
 * "Better Medical Decisions":Mission-Statement#speed-up-decision-making
