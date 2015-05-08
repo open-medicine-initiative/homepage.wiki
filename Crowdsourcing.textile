@@ -1,9 +1,7 @@
 bq. *I not only use all the brains that I have, but all that I can borrow.*<br />
 - _Woodrow Wilson_
 
-
-
-The creation, maintenance and future development of openMediAid is a crowd-sourced process, in other words it is the responsibility of all people who collaborate in the project. openMediAid is not a project of a single person, not even a few hundred. As the target audience includes millions of people, openMediAid's success will be based on the participation of a large and diverse group of volunteers.
+The creation, maintenance and future development of OPENMEDiAID is a crowd-sourced process, in other words it is the responsibility of all people who collaborate in the project. OPENMEDiAID is not a project of a single person, not even a few hundred. As the target audience includes millions of people, OPENMEDiAID's success will be based on the participation of a large and diverse group of volunteers.
 
 h2(#but-what-is-crowdsourcing). But what is crowdsourcing?
 
@@ -17,7 +15,6 @@ bq. *Crowdsourcing is an online, distributed problem-solving and production mode
 
 bq. *Crowdsourcing is a disciplined online process where people who have a common interest or affiliation (such as no-profit employees or followers ) collaborate in an organized and positive way towards accomplishing specific objectives.*<br />
 - _goodcrowds.com, "Why Non-Profits Should Use Crowdsourcing":http://goodcrowds.com/wp-content/uploads/2013/11/Why-Non-Profits-Should-Use-Crowdsourcing.pdf_
-
 
 
 Like in any organization, complex problems are solved by division into smaller problems which are distributed to the organization members who coordinate their solution. This is a very common scheme that is used basically anywhere where groups of people act to achieve a shared goal. Crowdsourcing is a way of expanding the people involved to boost creativity and productivity alike.

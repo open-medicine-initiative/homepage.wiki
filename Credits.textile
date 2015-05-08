@@ -1,6 +1,6 @@
 h1(#hall-of-fame). Hall of fame
 
-OpenMediAid would not be what it is without all the contributions made by great people and organizations. We want to appreciate their work and by showing the mosaik of contributions where each single piece matters.
+OPENMEDiAID would not be what it is without all the contributions made by great people and organizations. We want to appreciate their work and by showing the mosaik of contributions where each single piece matters.
 
 h2(#people). People
 * "Sven Gumbrecht":http://gumbrecht.org/ for his advice on the by-laws and founding process of the "Open Medicine Initiative":http://open-medicine-initiative.org

@@ -14,7 +14,7 @@ bq. Social information filtering essentially automates the process of &quot;word
 
 
 
-The openMediAid recommender system assumes that what has worked for some will work for others who are in some ways similar. What has explained the condition of one may explain the condition of another.
+The OPENMEDiAID recommender system assumes that what has worked for some will work for others who are in some ways similar. What has explained the condition of one may explain the condition of another.
 
 bq. Recommender systems use the opinions of a community of users to help individuals in that community to more effectively identify content of interest from a potentially overwhelming set of choices.
 (Herlocker et al.(2004), Evaluating collaborative filtering recommender systems)

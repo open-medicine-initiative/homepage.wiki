@@ -4,6 +4,8 @@
 * "MEDICAL PROFILES":Medical-Profiles#top
 * "MISSION STATEMENT":Mission-Statement#top
 * "TEAM":About-us#top
+
+..."more":#footer
 <hr />
 Support the current **"fundraising campaign":www.gofundme.com/openmediaid**
 <hr />
