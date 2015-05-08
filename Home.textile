@@ -11,7 +11,7 @@ OpenMediAid resembles a *data-driven social network with* databases of medical k
 
 h6. ...to collaborate on health management
 
-OpenMediAid aims for an evidence based approach to medical decision making: Structured *data collection and knowledge transfer* within a large community increases information transparency and *empowers patients* to take qualified medical decisions. **Complementary medicine**, **Traditional Chinese Medicine** and other branches of **alternative medicine** are as much supported as predominant **academic medicine**.
+OpenMediAid aims for an evidence based approach to medical decision making: Structured *data collection and knowledge transfer* within a large community increases information transparency and *empowers patients* to take qualified medical decisions.
 
 "!https://github.com/open-medicine-initiative/homepage/wiki/resources/profile-matching-process.png(openmediaid)!":https://github.com/open-medicine-initiative/homepage/wiki/resources/profile-matching-process.png
 
