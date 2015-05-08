@@ -6,8 +6,9 @@
 * "TEAM":About-us#top
 
 ..."more":#footer
+
 <hr />
-Support the current **"fundraising campaign":www.gofundme.com/openmediaid**
+Support the **"FUNDRAISING CAMPAIGN":www.gofundme.com/openmediaid**
 <hr />
 
 "Facebook":https://www.facebook.com/open.medicine.initiative | "Twitter":https://twitter.com/openmediaid
