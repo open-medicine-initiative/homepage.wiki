@@ -2,11 +2,10 @@
 
 * "HOW IT WORKS":How-it-works#top
 * "MEDICAL PROFILES":Medical-Profiles#top
-* "MISSION STATEMENT":Mission-Statement#top*
+* "MISSION STATEMENT":Mission-Statement#top
 * "TEAM":About-us#top
 <hr />
-Support the current "fundraising campaign":www.gofundme.com/openmediaid
+Support the current **"fundraising campaign":www.gofundme.com/openmediaid**
 <hr />
-
 
 "Facebook":https://www.facebook.com/open.medicine.initiative | "Twitter":https://twitter.com/openmediaid
