@@ -21,7 +21,7 @@ Patients manage and share their medical profiles on the platform (1). Supervised
 _OPENMEDiAID will_
 * provide a well-designed implementation of a "digital health record":Features#personal-medical-profile
 * use matching algorithms to help patients connect in "medical support groups":Features#medical-support-groups
-* use a thoughtfully designed "medical language":Medical-Data-Model#medical-language and "meta model":Medical-Data_Model#top to describe patients medical data
+* use a thoughtfully designed "model":Medical-Data_Model#top of "medical language":Medical-Data-Model#medical-language to describe patients medical data
 * combine "collective human intelligence":Crowdsourcing with modern data processing technologies
 * impose no limits on the included types of medicine but analyze all of them using the scientific method
 * take great care about "data privacy/protection":Data-Privacy
