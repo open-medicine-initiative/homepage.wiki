@@ -21,6 +21,7 @@ To protect against such types of data corruption some layers of control and trus
 * there is a continuous peer-review process of profiles and other parts of the model
 
 <a name="community-moderation></a>
+
 Similar to the elaborate permission system used by the "stackexchange":http://stackexchange.com/ communities, a system of control is established using different roles that a community member can fulfil
 
 Other factors that influence data quality:
