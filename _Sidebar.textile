@@ -9,14 +9,14 @@
 
 <hr />
 
-**[Open Medicine Initiative e.V.](www.open-medicine-initiative.org)**
-* [Mission](https://github.com/open-medicine-initiative/org/tree/master/articles-of-association/en#preamble)
-* [Membership](https://github.com/open-medicine-initiative/org#contribute)<br />
-* [Online Groups](www.open-medicine.org)
+**"Open Medicine Initiative e.V.":www.open-medicine-initiative.org**
+* "Mission":https://github.com/open-medicine-initiative/org/tree/master/articles-of-association/en#preamble
+* "Membership":https://github.com/open-medicine-initiative/org#contribute
+* "Online Groups":www.open-medicine.org
 
 
 <hr />
-Support the **"FUNDRAISING CAMPAIGN":www.gofundme.com/openmediaid**
+The **"FUNDRAISING CAMPAIGN":www.gofundme.com/openmediaid** needs your support!
 <hr />
 
 "Facebook":https://www.facebook.com/open.medicine.initiative | "Twitter":https://twitter.com/openmediaid
