@@ -5,6 +5,7 @@ OPENMEDiAID would not be what it is without all the contributions made by great 
 h2(#people). People
 * "Sven Gumbrecht":http://gumbrecht.org/ for his advice on the by-laws and founding process of the "Open Medicine Initiative":http://open-medicine-initiative.org
 * Christof Lange for his many hours of work on our server infrastructure
+* Charlotte Davies for the excellent translation of the "articles of association":https://github.com/open-medicine-initiative/org/tree/master/articles-of-association/en#preamble
 
 
 h2(#protoolsorg). Projects, tools and organizations...
