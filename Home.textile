@@ -6,15 +6,15 @@ bq. *...under the right circumstances, groups are remarkably intelligent, and ar
 
 h6. Communities of patients
 
-OPENMEDiAID is a *non-profit*, patient-centred and *collaborative medicine platform* built to help patients find and create medical information and community support. An important philosophy of is that patient experience is as important as professional medical knowledge. Its medical knowledge is therefore build by patients and medical specialists alike.
+OPENMEDiAID is a *non-profit*, patient-centred and *collaborative medicine platform* built to help patients find and create medical information and community support. For OPENMEDiAID patient experience is as important as doctors expertise - therefore both patients and professionals will contribute to the medical knowledge in a peer reviewed community process.
 
 h6. ...use data and technology
 
-OPENMEDiAID is a *data-driven* social network for medicine with tools for *visualization and statistical analysis* of medical data. Matching algorithms help patients to connect in support groups - groups of patients who are similar - in which each individual can benefit from the insights of other members.
+OPENMEDiAID is a *data-driven* social network for medicine. An ecosystem for a community to build tools for *collection, visualization and statistical analysis* of medical data. Matching algorithms help people to connect in support groups of similar patients in which each individual can benefit from the insights of other members.
 
-h6. ...to build a digital commons for medical decision making
+h6. ...to build a digital commons for better medical decision making
 
-OPENMEDiAID supports a collaborative and evidence-based approach to medical decision making: Structured *data collection and knowledge transfer* within a large community brings information transparency and *empowers patients* to take qualified medical decisions.
+OPENMEDiAID wants a collaborative and evidence-based approach to medical decision making: Structured *data collection and knowledge transfer* within a large community brings information transparency and *empowers patients* to take qualified medical decisions. A thoughtfully designed digital commons for medicine!
 
 "!https://github.com/open-medicine-initiative/homepage/wiki/resources/profile-matching-process.png(openmediaid)!":https://github.com/open-medicine-initiative/homepage/wiki/resources/profile-matching-process.png
 
@@ -28,7 +28,7 @@ _OPENMEDiAID will_
 * combine "collective human intelligence":Crowdsourcing with modern data processing technologies
 * impose no limits on the included types of medicine but analyze all of them using the scientific method
 * take great care about "data privacy/protection":Data-Privacy
-* rely on peer-review and "trust-based community moderation":Challenges#community-moderation to continuously improve "data quality":Challenges#data-quality
+* rely on peer-review and "trust-based community moderation":Challenges#community-moderation to maintain "data quality":Challenges#data-quality
 * provide first class support for internationalization to make it available in many languages
 <hr />
 
