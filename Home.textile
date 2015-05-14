@@ -6,7 +6,8 @@ bq. *...under the right circumstances, groups are remarkably intelligent, and ar
 
 h6. Communities of patients
 
-OPENMEDiAID is a *non-profit*, patient-centred and *collaborative medicine platform* built to help patients find and create medical information and community support. For OPENMEDiAID patient experience is as important as doctors expertise - therefore both patients and professionals will contribute to the medical knowledge in a peer reviewed community process.
+OPENMEDiAID is a *non-profit*, patient-centred and *collaborative medicine platform* built to help patients find and create medical information and community support.
+Patient experience is as important as doctors expertise - therefore both patients and professionals will contribute to the medical knowledge in a peer reviewed community process.
 
 h6. ...use data and technology
 
