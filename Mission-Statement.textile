@@ -15,7 +15,7 @@ Medical decision making is about choosing the best options from a set of possibl
 
 a. The choice of tests and examinations in the process of differential diagnosis
 
-b. Deciding on a diagnosis from a set of candidates (different diseases may present themselves in very similar ways),
+b. Deciding on a diagnosis from a set of candidates (different diseases may present themselves in very similar ways)
 
 c. Choice of treatment
 
