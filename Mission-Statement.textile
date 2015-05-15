@@ -13,11 +13,9 @@ h1. Improving medical decisions
 
 Medical decision making is about choosing the best options from a set of possible alternatives:
 
-a. The choice of tests and examinations in the process of differential diagnosis
-
-b. Deciding on a diagnosis from a set of candidates (different diseases may present themselves in very similar ways)
-
-c. Choice of treatment
+* The choice of tests and examinations in the process of differential diagnosis
+* Deciding on a diagnosis from a set of candidates (different diseases may present themselves in very similar ways)
+* Choice of treatment
 
 With billions of people around, most medical problems have already been addressed by a number of people. The problem is that the resulting knowledge is not easily accessible to others: they are unaware of the solutions that other people with similar conditions have already found. Obviously, people can make *significant progress simply by following the advice and ideas of others* who have already walked a bit of the path. The success stories of word-of-mouth recommendations show that even individual experiences can help guide others. Moreover, each reported medical case contributes to the empirical evidence which allows medical decisions to be taken even more accurately. Clearly, there is a need to systematise the collection, classification and sharing of individual cases.
 
