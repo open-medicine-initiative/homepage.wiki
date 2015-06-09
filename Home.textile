@@ -33,9 +33,9 @@ _OPENMEDiAID will_
 * provide first class support for internationalization to make it available in many languages
 <hr />
 
-|=. *We need your help!*|
-|=. _The OPENMEDiAID project is still in early planning and prototyping phase_|
+|=. *You can be part of it!*|
 |=. Read about the *"project status":#project-planning* and how to *"contribute":#contribute*.|
+|=. Support the current *"Crowdfunding":http://www.gofundme.com/openmediaid*_|
 
 h1(#missed-opportunities-in-health-care). Missed opportunities in health care
 
