@@ -35,7 +35,7 @@ _OPENMEDiAID will_
 
 |=. *You can be part of it!*|
 |=. Read about the *"project status":#project-planning* and how to *"contribute":#contribute*.|
-|=. Support the current *"Crowdfunding":http://www.gofundme.com/openmediaid*_|
+|=. Help us with our *"CROWDFUNDING":http://www.gofundme.com/openmediaid*|
 
 h1(#missed-opportunities-in-health-care). Missed opportunities in health care
 
