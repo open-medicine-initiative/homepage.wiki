@@ -41,9 +41,11 @@ OPENMEDiAID aims to improve this situation with structured data models, peer rev
 
 <a name="following-evidence"></a>
 
-bq. *Focus on what helps*
+bq. *Be open*
 
 Many areas of public health care are influenced by financial interests of the pharmaceutical / medical industry. Potential for profit may determine which medical areas are primarily researched. This in turn defines which kinds of treatment are backed-up with empirical data, get recommended by doctors and covered by health care providers.
 
-OPENMEDiAID, in contrast, has no other interest than helping people get better and as such includes and promotes methods that have shown to be working. It embraces the creativity that people have when looking for solutions to their problems.
+This also affects the communities of people with rare diseases. The low volume of potential customers causes limited revenue expectations for companies - they will most likely not invest into research in that area.  
+
+OPENMEDiAID, in contrast, has no other interest than helping people get better and as such includes and promotes methods that have shown to be working. It embraces the creativity that people have when looking for solutions to their problems. It provides opportunities for any patient community to gather information and mutual support.
 
