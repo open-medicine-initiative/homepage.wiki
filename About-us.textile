@@ -11,11 +11,7 @@ Are you looking for an opportunity to shape and develop the OPENMEDiAID platform
 Beginning in summer 2009 he spent a year in a rural area of Mexico where he gave computer lessons at a secondary school and managed IT infrastructure of an NGO. In early spring 2012 and after approximately 2 years of persistent health problems, he was diagnosed with a form of rheumatism called Morbus Bechterew. | ??After many consultations with different doctors I experienced how little effort was made to include myself into the process of dealing with my illness. The most useful information actually resulted from my own research and recommendations of people I talked to. 
 During my Internet searches I hit many pay-walls and was overwhelmed by unstructured and low-quality medical information.<br /> As a software developer I know this can be done much better. As a human being I trust in the powers and intelligence of the crowd. As a patient I want to share my medical data with others in order to give and receive help.??|
 
-<a name="andreas"></a>
 
-| !https://github.com/open-medicine-initiative/homepage/wiki/images/oma/team/andreas.jpg(Portrait Andreas)! | *Andreas Andresen (30)*, mathematician |
-| is about to finish his doctorate thesis in theoretical statistics at the &quot;Weierstraß Institute for Analysis and Stochastic&quot;. During his studies at the Humboldt-University Berlin he was involved in the initiatives &quot;Stipendienkritik&quot; und &quot;Stipendienspenden&quot; which were trying to make the distribution of grants more suited to the actual needs of the receivers. He also has his personal story of persistent health problems as a motivation for his work on OPENMEDiAID. | ??After returning from South Africa I started to suffer from frequently reoccurring infections that significantly impaired my general well-being and my ability to do sports. Due to &quot;unspecific symptoms&quot; family doctors and medical specialists were soon at their wits end.
-Consultations were repeatedly very superficial and suggested treatments not more elaborate than what one would find in the suggestions of Wikipedia. I want to use my analytical skills and knowledge of mathematical statistics to contribute to the machine learning algorithms that will make OPENMEDiAID a smart promoter of knowledge.??|
 
 <a name="richard"></a>
 
@@ -35,6 +31,11 @@ Do you feel like contributing to the project regularly but without the commitmen
 h2(#board-of-advisors). Board of advisors
 
 The board of advisors consists of experts in different areas who are supporting the project as consultants. They provide the project with their expertise and guidance for specific questions that require very special knowledge.
+
+<a name="andreas"></a>
+
+| !https://github.com/open-medicine-initiative/homepage/wiki/images/oma/team/andreas.jpg(Portrait Andreas)! | *Andreas Andresen (30)*, mathematician |
+| is about to finish his doctorate thesis in theoretical statistics at the &quot;Weierstraß Institute for Analysis and Stochastic&quot;. During his studies at the Humboldt-University Berlin he was involved in the initiatives &quot;Stipendienkritik&quot; und &quot;Stipendienspenden&quot; which were trying to make the distribution of grants more suited to the actual needs of the receivers. | The internet is great where it features helpful, social, open and democratic services. OpenMediaAid is exactly that and fills a huge gap. I want to use my analytical skills and knowledge of mathematical statistics to contribute to the machine learning algorithms that will make OPENMEDiAID a smart promoter of knowledge.??|
 
 |!https://github.com/open-medicine-initiative/homepage/wiki/images/oma/board/boris.jpg(Portrait Boris)!| *"Boris Bornemann":http://www.researchgate.net/profile/Boris_Bornemann (30)*, Psychologist|
 |is pursuing a PhD in psychology/neuroscience at the Max Planck Institute for Human Cognitive and Brain Sciences. His main interest lies in the development of methods that empower people to understand and manage their own mental and bodily health.| ??We're all potential experts on our own bodies and minds. If this individual expertise is aggregated through a well functioning IT system and combined with scientific knowledge, we will learn new things about illness, treatments and how they work. This is what OPENMEDiAID aims for. I try to support the project with my scientific and psychological knowledge such that the medical data model can incorporate mind-body-interactions which have become more and more apparent in medical research. I believe OPENMEDiAID will make a big difference by empowering people and involving their expertise in the endeavour to create healthier lives for all of us.??|
