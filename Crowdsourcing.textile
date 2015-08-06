@@ -47,25 +47,25 @@ Crowdsourcing the process of solving difficult problems has successfully been do
 
 h2(#crowdsourced-health-care). Crowdsourced health care
 
-* "$":http://www.curetogether.com
+* "curetogether":http://www.curetogether.com
 
-* "$":http://curecrowd.com/
+* "curecrowd":http://curecrowd.com/
 
-* "$":http://www.crowdmed.com
+* "crowdmed":http://www.crowdmed.com
 
-* "$":http://www.forbes.com/sites/matthewherper/2011/07/14/diagnosis-by-facebook-can-we-crowdsource-medicine/
+* "can-we-crowdsource-medicine?":http://www.forbes.com/sites/matthewherper/2011/07/14/diagnosis-by-facebook-can-we-crowdsource-medicine/
 
-* "$":http://social.eyeforpharma.com/epharma/can-we-crowdsource-medicine
+* "can-we-crowdsource-medicine?":http://social.eyeforpharma.com/epharma/can-we-crowdsource-medicine
 
-* "$":http://crowdsourcing.typepad.com/cs/2008/08/can-we-crowds-1.html
+* "can-we-crowdsource-medicine?":http://crowdsourcing.typepad.com/cs/2008/08/can-we-crowds-1.html
 
 Further reading:
 
 * "$":http://www.osdd.net/about-us/our-team/chief-mentor/message-from-chief-mentor
 
-* "$":http://goodcrowds.com/blog
+* "goodcrowds":http://goodcrowds.com/blog
 
-* "$":http://www.crowdsourcing.org
+* "crowdsourcing.org":http://www.crowdsourcing.org
 
-* "$":http://faculty.msb.edu/homak/homahelpsite/WebHelp%20061813/Wisdom_of_Crowds_-_Book_Summary.pdf
+* "Wisdom of Crowds - Summary":http://faculty.msb.edu/homak/homahelpsite/WebHelp%20061813/Wisdom_of_Crowds_-_Book_Summary.pdf
 
