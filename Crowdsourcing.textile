@@ -37,11 +37,11 @@ h2(#crowdsourcing-success). Crowdsourcing success
 
 Crowdsourcing the process of solving difficult problems has successfully been done many times. One of the most known success stories is the online encyclopedia &quot;Wikipedia&quot;. Other examples
 
-* "$":http://helpfromhome.org/
+* "helpfromhome.org":http://helpfromhome.org/
 
-* "$":http://fold.it/portal/
+* "Fold it - Protein folding game":http://fold.it/portal/
 
-* "$":http://www.osdd.net/
+* "Open Source Drug Discovery":http://www.osdd.net/
 
 <a name="ehealth-success-stories"></a>
 
@@ -61,7 +61,7 @@ h2(#crowdsourced-health-care). Crowdsourced health care
 
 Further reading:
 
-* "$":http://www.osdd.net/about-us/our-team/chief-mentor/message-from-chief-mentor
+* "health as a right and health as a business[...]":http://www.osdd.net/about-us/our-team/chief-mentor/message-from-chief-mentor
 
 * "goodcrowds":http://goodcrowds.com/blog
 
